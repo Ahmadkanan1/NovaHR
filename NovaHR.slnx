@@ -1,6 +1,14 @@
 <Solution>
-  <Project Path="src/NovaHR.API/NovaHR.API.csproj" />
-  <Project Path="src/NovaHR.Application/NovaHR.Application.csproj" />
-  <Project Path="src/NovaHR.Domain/NovaHR.Domain.csproj" />
-  <Project Path="src/NovaHR.Infrastructure/NovaHR.Infrastructure.csproj" />
+  <Folder Name="/docs/" />
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/NovaHR.API/NovaHR.API.csproj" />
+    <Project Path="src/NovaHR.Application/NovaHR.Application.csproj" />
+    <Project Path="src/NovaHR.Domain/NovaHR.Domain.csproj" />
+    <Project Path="src/NovaHR.Infrastructure/NovaHR.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
 </Solution>
