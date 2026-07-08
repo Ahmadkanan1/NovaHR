@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/NovaHR.API/NovaHR.API.csproj" />
+  <Project Path="src/NovaHR.Application/NovaHR.Application.csproj" />
+  <Project Path="src/NovaHR.Domain/NovaHR.Domain.csproj" />
+  <Project Path="src/NovaHR.Infrastructure/NovaHR.Infrastructure.csproj" />
+</Solution>
